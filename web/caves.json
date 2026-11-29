@@ -143,7 +143,79 @@
       "data": {
         "url": "https://github.com/CaveSurveying/gb.mendips.burrington",
         "label": "CaveSurveying/gb.mendips.burrington"
-      }
+      },
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Lionel's Hole",
+          "file": "media/entrance-lionel-s-hole.jpg",
+          "title": "Lionel's Hole entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Pierre's Pot",
+          "file": "media/entrance-pierre-s-pot.jpg",
+          "title": "Pierre's Pot entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Read's Cavern",
+          "file": "media/entrance-read-s-cavern.jpg",
+          "title": "Read's Cavern entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Tween Twins Hole",
+          "file": "media/entrance-tween-twins-hole.jpg",
+          "title": "Tween Twins Hole entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Drunkard's Hole",
+          "file": "media/entrance-drunkard-s-hole.jpg",
+          "title": "Drunkard's Hole entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Sidcot Swallet",
+          "file": "media/entrance-sidcot-swallet.jpg",
+          "title": "Sidcot Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "East Twin Swallet",
+          "file": "media/entrance-east-twin-swallet.jpg",
+          "title": "East Twin Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Bath Swallet",
+          "file": "media/entrance-bath-swallet.jpg",
+          "title": "Bath Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Goatchurch Cavern",
+          "file": "media/entrance-goatchurch-cavern.jpg",
+          "title": "Goatchurch Cavern entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Rod's Pot",
+          "file": "media/entrance-rod-s-pot.jpg",
+          "title": "Rod's Pot entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "goatchurch",
@@ -178,7 +250,16 @@
         "page_credit": "Drawn survey: the 2012 resurvey of the entrance series (Stuart Alldred, Simon Hadfield, Sarah Rae and others), drawn in Therion and tied to the 2006 survey"
       },
       "about": "notes/goatchurch.md",
-      "notice": "The drawn plan covers the entrance series only, and there are no passage names: take a full survey underground. The routes are worked out by computer from the survey&rsquo;s centreline: they show which passages join, not how to get through them. They don&rsquo;t know about the pitches, squeezes, climbs, water or digs on the way, so they&rsquo;re no guide for a trip."
+      "notice": "The drawn plan covers the entrance series only, and there are no passage names: take a full survey underground. The routes are worked out by computer from the survey&rsquo;s centreline: they show which passages join, not how to get through them. They don&rsquo;t know about the pitches, squeezes, climbs, water or digs on the way, so they&rsquo;re no guide for a trip.",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Goatchurch Cavern",
+          "file": "media/entrance-goatchurch-cavern.jpg",
+          "title": "Goatchurch Cavern entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "reads",
@@ -250,7 +331,16 @@
           "Reads.MainChamber.2.12": "Read's Cavern",
           "Reads.DryEnt.1.0": "Read's Cavern, dry entrance"
         }
-      }
+      },
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Read's Cavern",
+          "file": "media/entrance-read-s-cavern.jpg",
+          "title": "Read's Cavern entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "pierres",
@@ -299,7 +389,16 @@
         "Main Streamway Inlet": "PierresPot.Twinkletoes.15",
         "Upstream Sump 1": "PierresPot.Twinkletoes.23a",
         "The Blue Pool": "PierresPot.Pierres_upstream.PP7"
-      }
+      },
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Pierre's Pot",
+          "file": "media/entrance-pierre-s-pot.jpg",
+          "title": "Pierre's Pot entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "rodsbath",
@@ -327,7 +426,23 @@
       },
       "area": "Burrington Combe, Mendip",
       "page": "rodsbath",
-      "path": "rodsbath/3d"
+      "path": "rodsbath/3d",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Bath Swallet",
+          "file": "media/entrance-bath-swallet.jpg",
+          "title": "Bath Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        },
+        {
+          "kind": "photo",
+          "at": "Rod's Pot",
+          "file": "media/entrance-rod-s-pot.jpg",
+          "title": "Rod's Pot entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "tween",
@@ -366,7 +481,16 @@
           "Tween.82": "Tween Twins, old entrance",
           "Tween.83": "Tween Twins, old entrance (2)"
         }
-      }
+      },
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Tween Twins Hole",
+          "file": "media/entrance-tween-twins-hole.jpg",
+          "title": "Tween Twins Hole entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "drunkards",
@@ -405,7 +529,16 @@
         "The Dig": "drunkards.49",
         "Vertical Rift": "drunkards.15",
         "Blind Pot": "drunkards.48"
-      }
+      },
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Drunkard's Hole",
+          "file": "media/entrance-drunkard-s-hole.jpg",
+          "title": "Drunkard's Hole entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "bos",
@@ -480,7 +613,16 @@
         "(?i)\\.lh10": "Far Streamway"
       },
       "about": "notes/lionels.md",
-      "notice": "Only about 0.3 km of Lionel's Hole (about 1 km) is in this survey: most of the maze isn't shown. The routes are worked out by computer from the survey&rsquo;s centreline: they show which passages join, not how to get through them. They don&rsquo;t know about the pitches, squeezes, climbs, water or digs on the way, so they&rsquo;re no guide for a trip."
+      "notice": "Only about 0.3 km of Lionel's Hole (about 1 km) is in this survey: most of the maze isn't shown. The routes are worked out by computer from the survey&rsquo;s centreline: they show which passages join, not how to get through them. They don&rsquo;t know about the pitches, squeezes, climbs, water or digs on the way, so they&rsquo;re no guide for a trip.",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Lionel's Hole",
+          "file": "media/entrance-lionel-s-hole.jpg",
+          "title": "Lionel's Hole entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "easttwin",
@@ -514,7 +656,16 @@
         "(?i)\\.et01": "First and Second Chambers",
         "(?i)\\.et02": "Better Than Sex Series",
         "(?i)\\.sp0": "Spar Pot"
-      }
+      },
+      "media": [
+        {
+          "kind": "photo",
+          "at": "East Twin Swallet",
+          "file": "media/entrance-east-twin-swallet.jpg",
+          "title": "East Twin Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "sidcot",
@@ -537,7 +688,16 @@
       },
       "area": "Burrington Combe, Mendip",
       "page": "sidcot",
-      "path": "sidcot/3d"
+      "path": "sidcot/3d",
+      "media": [
+        {
+          "kind": "photo",
+          "at": "Sidcot Swallet",
+          "file": "media/entrance-sidcot-swallet.jpg",
+          "title": "Sidcot Swallet entrance",
+          "caption": "Photo: Mikey Waterworth, CC BY-SA, from Subterra (subterra.world)"
+        }
+      ]
     },
     {
       "id": "avelines",
