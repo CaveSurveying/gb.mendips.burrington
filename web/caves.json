@@ -7,7 +7,7 @@
     "index": false
   },
   "defaults": {
-    "notice": "The routes are worked out by computer from the survey&rsquo;s centreline: they show which passages join, not how to get through them, and know nothing of the pitches, squeezes, climbs, water or digs on the way. <b>Cave with people who know the way</b>: <a href=\"https://www.trycaving.co.uk/\">Try Caving</a> will find you a club. And <b>always leave a callout</b>: tell someone on the surface where you&rsquo;re going and when you&rsquo;ll be out, and if you&rsquo;re not back, to call 999, ask for the police, then cave rescue.",
+    "notice": "The routes are worked out by computer from the survey&rsquo;s centreline: they show which passages join, not how to get through them, and know nothing of the pitches, squeezes, climbs, water or digs on the way. <b>Cave with people who know the way</b>: <a href=\"https://newtocaving.com/\">New to Caving</a> will help you find a club. And <b>always leave a callout</b>: tell someone on the surface where you&rsquo;re going and when you&rsquo;ll be out, and if you&rsquo;re not back, to call 999, ask for the police, then cave rescue.",
     "notice_short": "&#9888; Not a guide for a trip. Cave with a club, and leave a callout.",
     "features": {"directions": false},
     "grid": {
@@ -251,7 +251,7 @@
         "page_credit": "Drawn survey: the 2012 resurvey of the entrance series (Stuart Alldred, Simon Hadfield, Sarah Rae and others), drawn in Therion and tied to the 2006 survey"
       },
       "about": "notes/goatchurch.md",
-      "notice": "The drawn plan covers the entrance series only, and there are no passage names: take a full survey underground. The routes are worked out by computer from the survey&rsquo;s centreline: they show which passages join, not how to get through them, and know nothing of the pitches, squeezes, climbs, water or digs on the way. <b>Cave with people who know the way</b>: <a href=\"https://www.trycaving.co.uk/\">Try Caving</a> will find you a club. And <b>always leave a callout</b>: tell someone on the surface where you&rsquo;re going and when you&rsquo;ll be out, and if you&rsquo;re not back, to call 999, ask for the police, then cave rescue.",
+      "notice": "The drawn plan covers the entrance series only, and there are no passage names: take a full survey underground. The routes are worked out by computer from the survey&rsquo;s centreline: they show which passages join, not how to get through them, and know nothing of the pitches, squeezes, climbs, water or digs on the way. <b>Cave with people who know the way</b>: <a href=\"https://newtocaving.com/\">New to Caving</a> will help you find a club. And <b>always leave a callout</b>: tell someone on the surface where you&rsquo;re going and when you&rsquo;ll be out, and if you&rsquo;re not back, to call 999, ask for the police, then cave rescue.",
       "media": [
         {
           "kind": "photo",
@@ -614,7 +614,7 @@
         "(?i)\\.lh10": "Far Streamway"
       },
       "about": "notes/lionels.md",
-      "notice": "Only about 0.3 km of Lionel's Hole (about 1 km) is in this survey: most of the maze isn't shown. The routes are worked out by computer from the survey&rsquo;s centreline: they show which passages join, not how to get through them, and know nothing of the pitches, squeezes, climbs, water or digs on the way. <b>Cave with people who know the way</b>: <a href=\"https://www.trycaving.co.uk/\">Try Caving</a> will find you a club. And <b>always leave a callout</b>: tell someone on the surface where you&rsquo;re going and when you&rsquo;ll be out, and if you&rsquo;re not back, to call 999, ask for the police, then cave rescue.",
+      "notice": "Only about 0.3 km of Lionel's Hole (about 1 km) is in this survey: most of the maze isn't shown. The routes are worked out by computer from the survey&rsquo;s centreline: they show which passages join, not how to get through them, and know nothing of the pitches, squeezes, climbs, water or digs on the way. <b>Cave with people who know the way</b>: <a href=\"https://newtocaving.com/\">New to Caving</a> will help you find a club. And <b>always leave a callout</b>: tell someone on the surface where you&rsquo;re going and when you&rsquo;ll be out, and if you&rsquo;re not back, to call 999, ask for the police, then cave rescue.",
       "media": [
         {
           "kind": "photo",
